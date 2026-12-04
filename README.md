@@ -6,7 +6,7 @@
 - 👀 I’m interested in web and Mobile development alongside software architecture
 - 🌱 I’m currently mastering C#
 - 💞️ I’m looking to expand my understanding of object-oriented programming in C#
-- 📫 How to reach me 0882555506 (whatsapp) or Dennis Garfield (facebook)
+- 📫 How to reach me +1 (201)481-1257 (whatsapp) or Dennis Garfield (facebook)
 - One special part about me. I am also a graphic Designer and with this i do my best to bring a special design element in all my work as a developer. which means,
 - I design UI UX projects
 
